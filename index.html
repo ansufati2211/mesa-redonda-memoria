@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesa Redonda: Memoria 2001 | Reportaje Especial</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-title">29-12-01</span>
+            <div class="loader-line"></div>
+            <p>Cargando...</p>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">MESA REDONDA</div>
+        
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#cronica">Crónica</a></li>
+            <li><a href="#visual">Archivo Visual</a></li>
+            <li><a href="#auditivo">Testimonio</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        
+        <img src="img/portada.jpg" alt="Fondo de cenizas" class="hero-bg">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="2000">
+            <p class="overline">Reportaje Especial</p>
+            <h1>Cenizas en Mesa Redonda</h1>
+            <p class="subtitle">La tragedia que cambió a Lima para siempre. Un recorrido por la memoria, el dolor y la reconstrucción.</p>
+            
+            <a href="#cronica" class="scroll-down">
+                Leer Historia
+                <div class="arrow">↓</div>
+            </a>
+        </div>
+    </header>
+
+    <section id="cronica" class="section-text">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="chapter">Capítulo I</span>
+                <h2>El infierno en la calle</h2>
+            </div>
+            
+            <article class="text-column">
+                <p class="drop-cap" data-aos="fade-right">E</p>
+                <p data-aos="fade-up">ran las 7:15 de la noche del 29 de diciembre. El Jirón Cuzco era un mar de gente, compras navideñas y comercio informal. Nadie imaginaba que, en cuestión de segundos, una chispa desataría una reacción en cadena que convertiría el centro de Lima en un infierno a cielo abierto.</p>
+                
+                <blockquote data-aos="zoom-in">
+                    "El cielo se puso negro. No era noche, era humo. Y el sonido no eran cohetes de celebración, eran gritos de auxilio."
+                </blockquote>
+
+                <p data-aos="fade-up">Más de 277 muertos oficiales, cientos de desaparecidos y heridas que, veinte años después, siguen abiertas. Esta es la historia de cómo la negligencia y la fatalidad se encontraron en una esquina de Mesa Redonda.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="visual" class="section-visual">
+        <div class="container">
+            <div class="section-header light" data-aos="fade-up">
+                <span class="chapter">Capítulo II</span>
+                <h2>Evidencia Gráfica</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="img-card card-large" data-aos="fade-up">
+                    <img src="img/img2.jpg" alt="Humo denso y caos">
+                    <div class="caption">
+                        <h3>Zona Cero</h3>
+                        <p>El denso humo cubrió el cielo de Lima, marcando el inicio de la tragedia.</p>
+                    </div>
+                </div>
+                
+                <div class="img-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="img/img3.jpg" alt="Fuego intenso">
+                    <div class="caption">
+                        <h3>La Ignición</h3>
+                        <p>El fuego consumiendo las galerías en minutos.</p>
+                    </div>
+                </div>
+                
+                <div class="img-card" data-aos="fade-up" data-aos-delay="400">
+                    <img src="img/img4.jpg" alt="Bomberos">
+                    <div class="caption">
+                        <h3>Lucha Desigual</h3>
+                        <p>Bomberos luchando contra lo imposible entre los escombros.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="auditivo" class="section-audio">
+        <div class="container" data-aos="fade-up">
+            <div class="audio-wrapper">
+                <div class="audio-info">
+                    <span class="chapter">Capítulo III</span>
+                    <h2>Testimonio Sonoro</h2>
+                    <p>Escucha la reconstrucción de los hechos basada en archivos radiales y testimonios. Se recomienda usar audífonos.</p>
+                </div>
+                
+                <div class="audio-player-box">
+                    <div class="visualizer"><span></span><span></span><span></span><span></span><span></span></div>
+                    <audio controls class="custom-audio">
+                        <source src="audio/relato.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el audio.
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h3>MESA REDONDA: 2001</h3>
+            <p>Proyecto de Periodismo de Investigación</p>
+            <small>&copy; 2024 - Todos los derechos reservados.</small>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
